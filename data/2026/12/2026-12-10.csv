@@ -1,0 +1,30 @@
+station_id,station_name,measured_at,parameter,value,text_value,unit,fetched_at
+BpoVZnko4a,Trg Ivana Pavla II,2026-12-10T00:00,NO2,12.6,,µg/m³,2026-12-10T00:39:03+01:00
+BpoVZnko4a,Trg Ivana Pavla II,2026-12-10T00:00,O3,8.8,,µg/m³,2026-12-10T00:39:03+01:00
+BpoVZnko4a,Trg Ivana Pavla II,2026-12-10T00:00,CO,883.4,,µg/m³,2026-12-10T00:39:03+01:00
+BpoVZnko4a,Trg Ivana Pavla II,2026-12-10T00:00,SO2,3.8,,µg/m³,2026-12-10T00:39:03+01:00
+BpoVZnko4a,Trg Ivana Pavla II,2026-12-10T00:00,PM10,72.1,,µg/m³,2026-12-10T00:39:03+01:00
+BpoVZnko4a,Trg Ivana Pavla II,2026-12-10T00:00,PM2.5,53.4,,µg/m³,2026-12-10T00:39:03+01:00
+BpoVZnko4a,Trg Ivana Pavla II,2026-12-10T00:00,Temperatura,1.8,,°C,2026-12-10T00:39:03+01:00
+BpoVZnko4a,Trg Ivana Pavla II,2026-12-10T00:00,Vlažnost,81.9,,%,2026-12-10T00:39:03+01:00
+BpoVZnko4a,Trg Ivana Pavla II,2026-12-10T00:00,Buka,60.1,,dB,2026-12-10T00:39:03+01:00
+BpoVZnko4a,Trg Ivana Pavla II,2026-12-10T00:00,EAQI kategorija,,Loše,,2026-12-10T00:39:03+01:00
+y0wgpaembO,Trg žrtava fašizma 8,2026-12-10T00:00,NO2,42.4,,µg/m³,2026-12-10T00:39:04+01:00
+y0wgpaembO,Trg žrtava fašizma 8,2026-12-10T00:00,O3,0.2,,µg/m³,2026-12-10T00:39:04+01:00
+y0wgpaembO,Trg žrtava fašizma 8,2026-12-10T00:00,CO,1079.7,,µg/m³,2026-12-10T00:39:04+01:00
+y0wgpaembO,Trg žrtava fašizma 8,2026-12-10T00:00,SO2,7.4,,µg/m³,2026-12-10T00:39:04+01:00
+y0wgpaembO,Trg žrtava fašizma 8,2026-12-10T00:00,PM10,22.2,,µg/m³,2026-12-10T00:39:04+01:00
+y0wgpaembO,Trg žrtava fašizma 8,2026-12-10T00:00,PM2.5,21.5,,µg/m³,2026-12-10T00:39:04+01:00
+y0wgpaembO,Trg žrtava fašizma 8,2026-12-10T00:00,Temperatura,0.8,,°C,2026-12-10T00:39:04+01:00
+y0wgpaembO,Trg žrtava fašizma 8,2026-12-10T00:00,Vlažnost,88.5,,%,2026-12-10T00:39:04+01:00
+y0wgpaembO,Trg žrtava fašizma 8,2026-12-10T00:00,Buka,60.0,,dB,2026-12-10T00:39:04+01:00
+y0wgpaembO,Trg žrtava fašizma 8,2026-12-10T00:00,EAQI kategorija,,Umjereno,,2026-12-10T00:39:04+01:00
+rWwjvJVwyR,Kolodvorska ulica,2026-12-10T00:00,CH3SH,5.5,,µg/m³,2026-12-10T00:39:05+01:00
+rWwjvJVwyR,Kolodvorska ulica,2026-12-10T00:00,SO2,4.5,,µg/m³,2026-12-10T00:39:05+01:00
+rWwjvJVwyR,Kolodvorska ulica,2026-12-10T00:00,NH3,6.4,,µg/m³,2026-12-10T00:39:05+01:00
+rWwjvJVwyR,Kolodvorska ulica,2026-12-10T00:00,H2S,5.0,,µg/m³,2026-12-10T00:39:05+01:00
+rWwjvJVwyR,Kolodvorska ulica,2026-12-10T00:00,Temperatura,-0.1,,°C,2026-12-10T00:39:05+01:00
+rWwjvJVwyR,Kolodvorska ulica,2026-12-10T00:00,Vlažnost,92.3,,%,2026-12-10T00:39:05+01:00
+rWwjvJVwyR,Kolodvorska ulica,2026-12-10T00:00,Vjetar,0.5,,m/s,2026-12-10T00:39:05+01:00
+rWwjvJVwyR,Kolodvorska ulica,2026-12-10T00:00,Oborine,0.0,,mm,2026-12-10T00:39:05+01:00
+rWwjvJVwyR,Kolodvorska ulica,2026-12-10T00:00,EAQI kategorija,,Dobro,,2026-12-10T00:39:05+01:00
